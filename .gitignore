@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration and keys
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local database and private uploads
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+backend/media/*
+!backend/media/.gitkeep
+
+# Node and frontend builds
+node_modules/
+dist/
+.vite/
+
+# Backups, logs and archives
+*.bak
+*.log
+*.zip
+*.rar
+*.7z
+
+# IDE, tools and operating system
+.idea/
+.vscode/
+.claude/
+.cl/
+.DS_Store
+Thumbs.db
